@@ -7,7 +7,8 @@ const app = express();
 
 app.use(cors());
 
-const PORT = 3001;
+const PORT = process.env.PORT || 3001;
+
 
 app.get('/', (req, res) => {
     res.send("InfoHub backend is running");
@@ -70,8 +71,8 @@ app.get("/api/currency", async(req, res)=>{
     }
 });
 
-app.listen(PORT,()=>{
-    console.log(`server running on http://localhost:${PORT}`);
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
 });
 
 
