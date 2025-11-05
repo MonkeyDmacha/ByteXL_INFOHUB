@@ -12,7 +12,8 @@ const CurrencyConverter = () => {
     setLoading(true);
     setError("");
     try {
-      const response = await axios.get(`https://infohub-server.onrender.com/api/currency?from=${from}&to=${to}`);
+      const response = await axios.get(`https://bytexl-infohub-r356.onrender.com/api/currency?from=${from}&to=${to}`);
+
 
       setRate(response.data.rate);
     } catch (err) {
