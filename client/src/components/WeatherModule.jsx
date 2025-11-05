@@ -16,9 +16,8 @@ const WeatherModule = () => {
     setLoading(true);
     setError("");
     try {
-      const response = await axios.get(
-        `http://localhost:3001/api/weather?city=${city}`
-      );
+      const response = await axios.get(`https://infohub-server.onrender.com/api/weather?city=${city}`);
+
       setWeather(response.data);
     } catch (err) {
       setError("Unable to fetch weather data 😞");

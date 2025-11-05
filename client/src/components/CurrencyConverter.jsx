@@ -12,9 +12,8 @@ const CurrencyConverter = () => {
     setLoading(true);
     setError("");
     try {
-      const response = await axios.get(
-        `http://localhost:3001/api/currency?from=${from}&to=${to}`
-      );
+      const response = await axios.get(`https://infohub-server.onrender.com/api/currency?from=${from}&to=${to}`);
+
       setRate(response.data.rate);
     } catch (err) {
       setError("Unable to fetch currency data 😞");
